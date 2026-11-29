@@ -16,7 +16,7 @@
     "highlightjs_language": "haskell"
   },
   "test_runner": {
-    "average_run_time": 3
+    "average_run_time": 6
   },
   "files": {
     "solution": [
