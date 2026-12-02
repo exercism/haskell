@@ -4,6 +4,7 @@ dependencies:
   - base
 
 library:
+  ghc-options: -Wall
   exposed-modules: EliudsEggs
   source-dirs: src
 
