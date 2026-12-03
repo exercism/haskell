@@ -23,13 +23,14 @@
       "test/Tests.hs"
     ],
     "example": [
-      ".meta/examples/success-standard/src/Pangram.hs"
+      ".meta/examples/success-standard/src/Pangram.hs",
+      ".meta/examples/success-standard/package.yaml"
     ],
     "invalidator": [
       "stack.yaml"
     ]
   },
-  "blurb": "Determine if a sentence is a pangram.",
+  "blurb": "Determine whether a phrase uses every letter in the Latin alphabet.",
   "source": "Wikipedia",
   "source_url": "https://en.wikipedia.org/wiki/Pangram"
 }

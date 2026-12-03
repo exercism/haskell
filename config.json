@@ -42,60 +42,93 @@
         "slug": "lucians-luscious-lasagna",
         "name": "Lucian's Luscious Lasagna",
         "uuid": "3aa220cb-606f-45c5-9b7a-4bce0e4eb20d",
-        "prerequisites": [],
-        "status": "beta",
         "concepts": [
           "basics"
-        ]
+        ],
+        "prerequisites": [],
+        "status": "beta"
       },
       {
-        "slug": "temperature",
-        "name": "Temperature",
-        "uuid": "6ed15adb-f022-4bbd-bbb3-22845deabc91",
+        "slug": "language-list",
+        "name": "Language List",
+        "uuid": "2770e2c0-883d-4336-be94-3b4ae7529ac3",
+        "concepts": [
+          "lists"
+        ],
         "prerequisites": [
           "basics"
         ],
-        "status": "beta",
+        "status": "beta"
+      },
+      {
+        "slug": "freelancer-rates",
+        "name": "Freelancer Rates",
+        "uuid": "85e17e39-9506-4dc8-bed6-ecc44c840cc1",
         "concepts": [
           "numbers"
-        ]
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "beta"
       },
       {
         "slug": "pacman-rules",
         "name": "Pac-Man Rules",
         "uuid": "9050f8c3-9976-4c4d-93e7-c9c549b1c524",
+        "concepts": [
+          "booleans"
+        ],
         "prerequisites": [
           "basics"
         ],
-        "status": "wip",
-        "concepts": [
-          "booleans"
-        ]
+        "status": "wip"
       },
       {
         "slug": "guessing-game",
         "name": "Guessing Game",
         "uuid": "fb9868eb-ce4f-4e6b-aa0d-b47d3451070f",
+        "concepts": [
+          "pattern-matching-literals"
+        ],
         "prerequisites": [
           "numbers"
         ],
-        "status": "beta",
-        "concepts": [
-          "pattern-matching-literals"
-        ]
+        "status": "beta"
       },
       {
         "slug": "valentines-day",
         "name": "Valentines Day",
         "uuid": "537d8df3-0b12-4dbe-aa86-65ae79c4de0e",
+        "concepts": [
+          "algebraic-data-types"
+        ],
         "prerequisites": [
           "pattern-matching-literals",
           "numbers"
         ],
-        "status": "beta",
+        "status": "beta"
+      },
+      {
+        "slug": "kitchen-calculator",
+        "name": "Kitchen Calculator",
+        "uuid": "d5ca4a8a-9c7f-400c-95fb-764bd655480e",
         "concepts": [
-          "algebraic-data-types"
-        ]
+          "tuples",
+          "pattern-matching"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "beta"
+      },
+      {
+        "slug": "temperature",
+        "name": "Temperature",
+        "uuid": "6ed15adb-f022-4bbd-bbb3-22845deabc91",
+        "concepts": [],
+        "prerequisites": [],
+        "status": "deprecated"
       }
     ],
     "practice": [
@@ -297,8 +330,7 @@
         "uuid": "dde7cf64-7e3b-4e5c-8a65-5d639fa8a307",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 5,
-        "topics": []
+        "difficulty": 5
       },
       {
         "slug": "luhn",
@@ -326,13 +358,21 @@
         ]
       },
       {
+        "slug": "flower-field",
+        "name": "Flower Field",
+        "uuid": "1eff202c-ef0c-43d2-9077-7837914bc8b0",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 7
+      },
+      {
         "slug": "minesweeper",
         "name": "Minesweeper",
         "uuid": "821f2081-dfc2-40c6-8e12-2907daa04416",
         "practices": [],
         "prerequisites": [],
         "difficulty": 7,
-        "topics": []
+        "status": "deprecated"
       },
       {
         "slug": "game-of-life",
@@ -340,8 +380,7 @@
         "uuid": "eb221634-15c6-463c-8268-54a3c3aa0c66",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 7,
-        "topics": []
+        "difficulty": 7
       },
       {
         "slug": "perfect-numbers",
@@ -496,8 +535,7 @@
         "uuid": "00b6c83b-e652-4f71-a094-b3034f77fd7b",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 4,
-        "topics": []
+        "difficulty": 4
       },
       {
         "slug": "food-chain",
@@ -785,9 +823,10 @@
         ]
       },
       {
-        "slug": "matrix",
+        "slug": "grid",
         "name": "Matrix",
-        "uuid": "46502471-d2f8-4f25-a220-55b0caff435c",
+        "problem_specifications_slug": "matrix",
+        "uuid": "abea6827-a3a8-4d1c-9b6b-96c9bca84f26",
         "practices": [],
         "prerequisites": [],
         "difficulty": 4,
@@ -796,12 +835,37 @@
         ]
       },
       {
-        "slug": "binary-search",
+        "slug": "matrix",
+        "name": "Matrix (deprecated)",
+        "uuid": "46502471-d2f8-4f25-a220-55b0caff435c",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4,
+        "status": "deprecated",
+        "topics": [
+          "define_type"
+        ]
+      },
+      {
+        "slug": "binary-chop",
         "name": "Binary Search",
+        "problem_specifications_slug": "binary-search",
+        "uuid": "37bfcf61-31e1-4c34-abf9-e83db5ea047e",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5,
+        "topics": [
+          "maybe"
+        ]
+      },
+      {
+        "slug": "binary-search",
+        "name": "Binary Search (deprecated)",
         "uuid": "e714ed04-e633-4814-8885-323968f39046",
         "practices": [],
         "prerequisites": [],
         "difficulty": 5,
+        "status": "deprecated",
         "topics": [
           "maybe"
         ]
@@ -868,8 +932,7 @@
         "uuid": "01401d15-6667-4f94-bcd2-ec5a70df1cc6",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 4,
-        "topics": []
+        "difficulty": 4
       },
       {
         "slug": "sieve",
@@ -926,8 +989,7 @@
         "uuid": "78971281-153d-4bdc-8f90-4b7eded2b201",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 8,
-        "topics": []
+        "difficulty": 8
       },
       {
         "slug": "pov",
@@ -1042,8 +1104,7 @@
         "uuid": "f49d76f7-f826-4b6a-a514-47af7e84144a",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 6,
-        "topics": []
+        "difficulty": 6
       },
       {
         "slug": "sgf-parsing",
@@ -1097,8 +1158,7 @@
         "uuid": "7157a846-5846-47a4-97c2-daad7f763512",
         "practices": [],
         "prerequisites": [],
-        "difficulty": 3,
-        "topics": []
+        "difficulty": 3
       },
       {
         "slug": "roman-numerals",
@@ -1148,12 +1208,25 @@
         ]
       },
       {
-        "slug": "say",
+        "slug": "pronounce",
         "name": "Say",
+        "problem_specifications_slug": "say",
+        "uuid": "15d54824-3f26-4b2b-8d78-bb259e587ae0",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 6,
+        "topics": [
+          "maybe"
+        ]
+      },
+      {
+        "slug": "say",
+        "name": "Say (deprecated)",
         "uuid": "76384e4a-3d3e-4369-9a0d-55c47f91f17e",
         "practices": [],
         "prerequisites": [],
         "difficulty": 6,
+        "status": "deprecated",
         "topics": [
           "maybe"
         ]
@@ -1302,7 +1375,6 @@
         "practices": [],
         "prerequisites": [],
         "difficulty": 1,
-        "topics": null,
         "status": "deprecated"
       },
       {
@@ -1312,7 +1384,6 @@
         "practices": [],
         "prerequisites": [],
         "difficulty": 1,
-        "topics": null,
         "status": "deprecated"
       },
       {
@@ -1322,7 +1393,6 @@
         "practices": [],
         "prerequisites": [],
         "difficulty": 1,
-        "topics": null,
         "status": "deprecated"
       },
       {
@@ -1332,7 +1402,6 @@
         "practices": [],
         "prerequisites": [],
         "difficulty": 1,
-        "topics": null,
         "status": "deprecated"
       },
       {
@@ -1342,7 +1411,6 @@
         "practices": [],
         "prerequisites": [],
         "difficulty": 1,
-        "topics": null,
         "status": "deprecated"
       },
       {
@@ -1379,6 +1447,26 @@
         ]
       },
       {
+        "slug": "variable-length-quantity",
+        "name": "Variable Length Quantity",
+        "uuid": "dd914e41-bff2-4954-a3cf-fabe603795c1",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4,
+        "topics": [
+          "bitwise",
+          "either"
+        ]
+      },
+      {
+        "slug": "tree-building",
+        "name": "Tree Building",
+        "uuid": "9c8f03b1-1df1-482d-9edc-116e268fd2ea",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4
+      },
+      {
         "slug": "eliuds-eggs",
         "name": "Eliud's Eggs",
         "uuid": "73f0f60f-b4df-4384-adf1-4a03485459de",
@@ -1408,6 +1496,11 @@
       "name": "Booleans"
     },
     {
+      "uuid": "ef484ab5-d4d2-4d7c-b4b5-abb5920f916a",
+      "slug": "lists",
+      "name": "Lists"
+    },
+    {
       "uuid": "ca21a553-6fc1-49be-8f47-730f97330862",
       "slug": "pattern-matching-literals",
       "name": "Pattern Matching Literals"
@@ -1416,6 +1509,21 @@
       "uuid": "cb756cfd-9b5c-408d-bf3f-b2adc8322da3",
       "slug": "algebraic-data-types",
       "name": "Algebraic Data Types"
+    },
+    {
+      "uuid": "4c2ef692-3fb8-46c5-b047-b037449e33ce",
+      "slug": "tuples",
+      "name": "Tuples"
+    },
+    {
+      "uuid": "5bda814e-0dec-4952-ab62-44b1751bf6cc",
+      "slug": "pattern-matching",
+      "name": "Pattern Matching"
+    },
+    {
+      "uuid": "0d0a5b9f-647b-47e5-a903-f0feae46364b",
+      "slug": "guards",
+      "name": "Guards"
     }
   ],
   "key_features": [
@@ -1451,15 +1559,15 @@
     }
   ],
   "tags": [
+    "execution_mode/compiled",
     "paradigm/declarative",
     "paradigm/functional",
+    "platform/linux",
+    "platform/mac",
+    "platform/windows",
+    "runtime/standalone_executable",
     "typing/static",
     "typing/strong",
-    "execution_mode/compiled",
-    "platform/windows",
-    "platform/mac",
-    "platform/linux",
-    "runtime/standalone_executable",
     "used_for/backends",
     "used_for/financial_systems"
   ]

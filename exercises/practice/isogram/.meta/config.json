@@ -18,13 +18,14 @@
       "test/Tests.hs"
     ],
     "example": [
-      ".meta/examples/success-standard/src/Isogram.hs"
+      ".meta/examples/success-standard/src/Isogram.hs",
+      ".meta/examples/success-standard/package.yaml"
     ],
     "invalidator": [
       "stack.yaml"
     ]
   },
-  "blurb": "Determine if a word or phrase is an isogram.",
+  "blurb": "Determine whether a phrase is an isogram, a word with no repeated letters.",
   "source": "Wikipedia",
   "source_url": "https://en.wikipedia.org/wiki/Isogram"
 }

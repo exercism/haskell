@@ -21,7 +21,8 @@
       "test/Tests.hs"
     ],
     "example": [
-      ".meta/examples/success-standard/src/Beer.hs"
+      ".meta/examples/success-standard/src/Beer.hs",
+      ".meta/examples/success-standard/package.yaml"
     ],
     "invalidator": [
       "stack.yaml"
@@ -29,5 +30,5 @@
   },
   "blurb": "Produce the lyrics to that beloved classic, that field-trip favorite: 99 Bottles of Beer on the Wall.",
   "source": "Learn to Program by Chris Pine",
-  "source_url": "https://pine.fm/LearnToProgram/?Chapter=06"
+  "source_url": "https://pine.fm/LearnToProgram/chap_06.html"
 }

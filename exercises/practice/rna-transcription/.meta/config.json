@@ -25,13 +25,14 @@
       "test/Tests.hs"
     ],
     "example": [
-      ".meta/examples/success-standard/src/DNA.hs"
+      ".meta/examples/success-standard/src/DNA.hs",
+      ".meta/examples/success-standard/package.yaml"
     ],
     "invalidator": [
       "stack.yaml"
     ]
   },
-  "blurb": "Given a DNA strand, return its RNA Complement Transcription.",
+  "blurb": "Given a DNA strand, return its RNA complement.",
   "source": "Hyperphysics",
   "source_url": "https://web.archive.org/web/20220408112140/http://hyperphysics.phy-astr.gsu.edu/hbase/Organic/transcription.html"
 }

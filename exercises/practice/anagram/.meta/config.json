@@ -22,13 +22,14 @@
       "test/Tests.hs"
     ],
     "example": [
-      ".meta/examples/success-settext/src/Anagram.hs"
+      ".meta/examples/success-settext/src/Anagram.hs",
+      ".meta/examples/success-settext/package.yaml"
     ],
     "invalidator": [
       "stack.yaml"
     ]
   },
-  "blurb": "Given a word and a list of possible anagrams, select the correct sublist.",
+  "blurb": "Find the words that use the same letters as another word.",
   "source": "Inspired by the Extreme Startup game",
   "source_url": "https://github.com/rchatley/extreme_startup"
 }

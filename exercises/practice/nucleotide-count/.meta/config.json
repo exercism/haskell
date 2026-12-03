@@ -27,13 +27,14 @@
       "test/Tests.hs"
     ],
     "example": [
-      ".meta/examples/success-standard/src/DNA.hs"
+      ".meta/examples/success-standard/src/DNA.hs",
+      ".meta/examples/success-standard/package.yaml"
     ],
     "invalidator": [
       "stack.yaml"
     ]
   },
   "blurb": "Given a DNA string, compute how many times each nucleotide occurs in the string.",
-  "source": "The Calculating DNA Nucleotides_problem at Rosalind",
+  "source": "The Counting DNA Nucleotides problem at Rosalind",
   "source_url": "https://rosalind.info/problems/dna/"
 }

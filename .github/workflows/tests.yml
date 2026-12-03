@@ -11,9 +11,9 @@ on:
 jobs:
   track-config:
     name: Check track configuration
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@692973e3d937129bcbf40652eb9f2f61becf3332 # v4.1.7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # main is needed in addition to HEAD, because the README check only
           # checks exercises changed since main. This fetches the entire repo's
@@ -25,9 +25,10 @@ jobs:
 
       - name: Install yq (for stack resolvers)
         run: |
-          sudo add-apt-repository -y ppa:rmescandon/yq
-          sudo apt-get -q update
-          sudo apt-get -y install yq
+          sudo apt-get update
+          sudo apt-get -y install wget
+          wget https://github.com/mikefarah/yq/releases/download/v4.46.1/yq_linux_amd64 -O /usr/local/bin/yq
+          chmod +x /usr/local/bin/yq
 
       - name: Ensure stack resolvers are synced
         run: bin/ensure-stack-resolvers-are-synced.sh
@@ -47,7 +48,7 @@ jobs:
 
   exercises:
     name: Check exercises
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         resolver:
@@ -65,13 +66,14 @@ jobs:
           # and an admin only needs to make "Check exercises (lts-from-exercises)" required.
           - lts-from-exercises
     steps:
-      - uses: actions/checkout@692973e3d937129bcbf40652eb9f2f61becf3332 # v4.1.7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install yq (for stack resolvers)
         run: |
-          sudo add-apt-repository -y ppa:rmescandon/yq
-          sudo apt-get -q update
-          sudo apt-get -y install yq
+          sudo apt-get update
+          sudo apt-get -y install wget
+          wget https://github.com/mikefarah/yq/releases/download/v4.46.1/yq_linux_amd64 -O /usr/local/bin/yq
+          chmod +x /usr/local/bin/yq
 
       - name: Resolve resolver
         id: resolve-resolver
@@ -95,7 +97,7 @@ jobs:
           # most of the time caches should hit.
           echo "::set-output name=week-no::$(date -u +%Y-%U)"
 
-      - uses: actions/cache@0c45773b623bea8c8e75f6c82b208c3cf94ea4f9
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         id: cache
         with:
           path: |
@@ -105,7 +107,7 @@ jobs:
           key: ${{ steps.resolve-resolver.outputs.resolver }}-${{ steps.week-no.outputs.week-no }}-${{ hashFiles('exercises/**/package.yaml') }}
           restore-keys: ${{ steps.resolve-resolver.outputs.resolver }}-${{ steps.week-no.outputs.week-no }}-
 
-      - uses: haskell-actions/setup@dd344bc1cec854a369df8814ce17ef337d6e6170
+      - uses: haskell-actions/setup@0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d
         with:
           enable-stack: true
           stack-version: "latest"
