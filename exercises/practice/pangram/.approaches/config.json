@@ -22,24 +22,6 @@
             "authors": [
                 "MatthijsBlom"
             ]
-        },
-        {
-            "uuid": "b130e9d5-4468-40c9-b78a-2c9b8f32ae9d",
-            "slug": "cross-off-all",
-            "title": "Cross off all letters at once",
-            "blurb": "Walking over the input, cross off letters of the alphabet as you go and finally check that none are left.",
-            "authors": [
-                "MatthijsBlom"
-            ]
-        },
-        {
-            "uuid": "07f33d97-d2f1-49e9-b23d-965e37749487",
-            "slug": "cross-off-one-by-one",
-            "title": "Cross off letters one by one",
-            "blurb": "Walking over the input, cross off letters of the alphabet one by one, continuously checking whether all have been removed already.",
-            "authors": [
-                "MatthijsBlom"
-            ]
         }
     ]
 }
