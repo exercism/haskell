@@ -40,7 +40,7 @@ Partiality is less objectionable in local functions than in global ones, because
 Indeed, in the solution highlighted above it is clear that `transcribe` will never be applied to a problematic character, as if there were any such characters in `dna` then `find` would have returned `Just _` and not `Nothing`.
 
 Still, it would be nice if it weren't necessary to check that `transcribe` is never applied to invalid characters.
-`transcribe` is forced by its `Char -> Char` type to either be partial or else to return bogus values for some inputs &ndash; which would be similarly undesirable.
+`transcribe` is forced by its `Char -> Char` type to either be partial or else to return bogus values for some inputs - which would be similarly undesirable.
 But another type, such as `Char -> Maybe Char`, would allow `transcribe` to be total.
 The other approaches use such a variant.
 
