@@ -111,7 +111,6 @@ The same logic can also be expressed using common functorial combinators such as
 
 [Read more about this approach][functorial-combinators].
 
-
 ## Approach: use `traverse`
 
 ```haskell
