@@ -170,10 +170,6 @@ The above definition of `map` can equivalently be written as
 map f = \case
   []     -> []
   x : xs -> f x : map f xs
-```
-
-
-[do-notation]:
     https://exercism.org/tracks/haskell/exercises/rna-transcription/approaches/do-notation
     "Approach: use do-notation"
 [elementary]:
