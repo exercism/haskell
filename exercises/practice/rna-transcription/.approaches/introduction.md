@@ -90,7 +90,6 @@ The [elementary solution][elementary] displays a common pattern that can equival
 [Read more about this approach][do-notation].
 
 ## Approach: use `Functor`/`Applicative` combinators
-
 ```haskell
 toRNA :: String -> Either Char String
 toRNA [] = pure []
