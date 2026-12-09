@@ -144,10 +144,6 @@ module DNA (toRNA) where
 {-
     The rest of your code here
 -}
-```
-
-
-#### `LambdaCase`
 
 Consider the following possible definition of `map`.
 
