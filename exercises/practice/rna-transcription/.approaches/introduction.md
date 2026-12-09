@@ -128,7 +128,6 @@ In fact, through a series of rewritings it can be shown to be equivalent.
 
 [Read more about this approach][traverse].
 
-
 ## General guidance
 
 ### Language extensions
