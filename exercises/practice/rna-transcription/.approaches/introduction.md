@@ -66,7 +66,6 @@ The approaches listed below show how much these functions can help to concisely 
 
 [Read more about this approach][elementary].
 
-
 ## Approach: use `do`-notation
 
 ```haskell
