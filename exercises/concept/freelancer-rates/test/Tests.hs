@@ -1,8 +1,12 @@
 import FreelancerRates (dailyRate, applyDiscount, monthlyRate, daysInBudget)
-import Test.Hspec (describe, hspec, it, shouldBe)
+import Test.Hspec        (Spec, describe, it, shouldBe)
+import Test.Hspec.Runner (configFailFast, defaultConfig, hspecWith)
 
 main :: IO ()
-main = hspec $
+main = hspecWith defaultConfig {configFailFast = True} specs
+
+specs :: Spec
+specs =
   describe "reply" $ do
     it "it's the hourly_rate times 8" $
       dailyRate 50 `shouldBe` 400.0
